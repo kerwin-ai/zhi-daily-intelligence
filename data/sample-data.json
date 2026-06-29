@@ -1,0 +1,13 @@
+{
+  "name": "Zhi Daily Intelligence sample data",
+  "mode": "demo",
+  "notice": "The running app generates current-date demo records at startup. These records are placeholders and must not be treated as live news or market data.",
+  "sampleTopics": [
+    "SME digitalisation",
+    "Courier and logistics Malaysia",
+    "Ringgit and fuel costs",
+    "Marketplace fulfilment",
+    "AI compliance",
+    "Regional supply chains"
+  ]
+}

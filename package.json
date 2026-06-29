@@ -1,0 +1,16 @@
+{
+  "name": "zhi-daily-intelligence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered daily news and financial intelligence dashboard for Kerwin Ng.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
