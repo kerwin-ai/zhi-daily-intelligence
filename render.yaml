@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: zhi-daily-intelligence
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_TIMEZONE
+        value: Asia/Kuala_Lumpur
+      - key: DATA_MODE
+        value: live
+      - key: DATA_FILE
+        value: ./data/live-app-data.json
+      - key: NEWS_API_PROVIDER
+        value: rss
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DEMO_USER_EMAIL
+        sync: false
+      - key: DEMO_USER_PASSWORD
+        sync: false

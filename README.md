@@ -78,6 +78,16 @@ Configure these through environment variables when ready:
 - `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`
 - `EMAIL_PROVIDER` and `EMAIL_API_KEY`
 
+## Public deployment
+
+The repository includes `render.yaml` for Render Blueprint deployment. Set these required environment variables in Render before making the URL public:
+
+- `DEMO_USER_EMAIL`
+- `DEMO_USER_PASSWORD`
+- `SESSION_SECRET` if you do not use Render's generated value
+
+Use `DATA_MODE=live` for actual RSS news. Keep the admin login private, because this MVP still includes admin controls and local JSON storage.
+
 ## Tests
 
 ```powershell
